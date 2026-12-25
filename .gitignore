@@ -1,0 +1,36 @@
+# Never commit copyrighted game files, lifted code, or built binaries
+*.exe
+*.exe.*
+*.dll
+*.asi
+*.m3d
+*.flt
+*.bif
+*.erf
+*.rim
+*.key
+*.tpc
+*.tga
+*.txi
+*.gui
+*.gui.bak
+*.wav
+*.mp3
+*.bik
+*.sav
+*.app/
+Override/
+TexturePacks/
+Miles/
+cache/
+venv/
+
+# Build & lifted artifacts
+*.c
+*.o
+*.s
+*.dSYM/
+*.log
+*.bak
+.DS_Store
+__pycache__/
